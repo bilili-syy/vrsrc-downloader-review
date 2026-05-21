@@ -1,0 +1,13 @@
+# Copy this file to local.properties and fill in local machine settings.
+# Do not commit local.properties.
+
+# Android SDK path, for example:
+# sdk.dir=C\:\\Users\\your-name\\AppData\\Local\\Android\\Sdk
+sdk.dir=
+
+# vrSrc review credentials. Leave empty until vrSrc approves the application.
+vrsrc.apiKey=
+vrsrc.apiHeader=Authorization
+vrsrc.downloadBaseUrl=
+vrsrc.archivePassword=
+

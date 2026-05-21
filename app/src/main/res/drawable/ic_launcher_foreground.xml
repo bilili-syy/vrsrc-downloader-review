@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#26a69a"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Cute pixel character body -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M44,58h20v16H44z"/>
+    <!-- Hair (pixel bangs) -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M40,38h28v6H40z"/>
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M38,42h4v8h-4z"/>
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M66,42h4v8h-4z"/>
+    <!-- Face -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M42,44h24v14H42z"/>
+    <!-- VR Headset on face -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M38,46h32v8H38z"/>
+    <!-- Headset strap -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M36,48h4v4h-4z"/>
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M68,48h4v4h-4z"/>
+    <!-- Lens glow (left) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M44,48h8v4h-8z"/>
+    <!-- Lens glow (right) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M56,48h8v4h-8z"/>
+    <!-- Cute blush -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M43,56h4v2h-4z"/>
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M61,56h4v2h-4z"/>
+    <!-- Smile -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M50,56h8v2h-8z"/>
+    <!-- Download arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,66h4v6h4l-6,6 -6,-6h4z"/>
+    <!-- Pixel sparkles -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M30,36h2v2h-2z"/>
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M76,40h2v2h-2z"/>
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M34,68h2v2h-2z"/>
+</vector>

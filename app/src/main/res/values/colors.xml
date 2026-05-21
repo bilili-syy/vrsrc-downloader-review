@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#26a69a</color>
+    <color name="primary">#26a69a</color>
+    <color name="status_done">#26a69a</color>
+    <color name="status_failed">#e53935</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    <color name="chip_text">#555555</color>
+    <color name="chip_text_selected">#ffffff</color>
+    <color name="tab_active">#26a69a</color>
+    <color name="tab_inactive">#999999</color>
+</resources>

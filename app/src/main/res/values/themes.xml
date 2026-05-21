@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VRPDownloader" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#26a69a</item>
+        <item name="colorPrimaryVariant">#00897b</item>
+        <item name="colorOnPrimary">#ffffff</item>
+        <item name="colorSecondary">#26a69a</item>
+        <item name="android:windowBackground">#f2faf6</item>
+        <item name="android:statusBarColor">#ffffff</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#f2faf6</item>
+    </style>
+
+    <style name="DarkDialog" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="android:windowBackground">#ffffff</item>
+        <item name="colorAccent">#26a69a</item>
+    </style>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Mint gradient background -->
+    <path
+        android:fillColor="#e0f7f0"
+        android:pathData="M0,0h48v48H0z"/>
+    <!-- VR Headset -->
+    <path
+        android:fillColor="#80cbc4"
+        android:pathData="M8,18h32v14c0,2 -2,4 -4,4H12c-2,0 -4,-2 -4,-4V18z"/>
+    <path
+        android:fillColor="#4db6ac"
+        android:pathData="M10,18c0,-4 4,-6 14,-6s14,2 14,6H10z"/>
+    <path
+        android:fillColor="#00897b"
+        android:pathData="M14,20h8v8h-8z"/>
+    <path
+        android:fillColor="#00897b"
+        android:pathData="M26,20h8v8h-8z"/>
+    <path
+        android:fillColor="#e0f7f0"
+        android:pathData="M15,21h2v2h-2z"/>
+    <path
+        android:fillColor="#e0f7f0"
+        android:pathData="M27,21h2v2h-2z"/>
+</vector>
